@@ -9,7 +9,7 @@
 - **Context:** Pre-AUM systematic research program
 - **Senior Review & Program Oversight:** Jeff Traister (formerly Guggenheim)
 - **Scientific Advisor:** Dr. Katsushi Arisaka (UCLA)
-- **Lead Researcher & Architecture:** Syed B. Hydari
+- **Lead Author and Researcher:** Syed B. Hydari
 - **Research Area:** Systematic portfolio architecture, risk-oriented research design, validation standards, and model-governance structure
 
 ## Overview
